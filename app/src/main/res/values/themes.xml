@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.RoseVintagePhone" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#48202C</item>
+        <item name="android:statusBarColor">#48202C</item>
+        <item name="android:navigationBarColor">#48202C</item>
+    </style>
+</resources>
